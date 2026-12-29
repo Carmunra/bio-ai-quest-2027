@@ -2,6 +2,26 @@
 
 Aplicativo desktop (Electron) gamificado para guiar uma jornada completa de formação em **Inteligência Artificial aplicada à Biotecnologia & Biologia Computacional** — da primeira linha de Python à pesquisa aberta reproduzível.
 
+## Start here · Your first study session
+
+Bio-AI Quest turns a year of studying AI and biotechnology into small, trackable tasks. The 60 project prompts are practice ideas. Each learner builds their own solutions.
+
+1. Run `npm install` and `npm start` from the project directory.
+2. Open the first module and choose one task. Write down a question before opening the study guide.
+3. Complete the exercise, record what surprised you and restart the app to check that progress persists.
+
+```mermaid
+flowchart LR
+ A[Study guides] --> B[Renderer]
+ B --> C[Preload bridge]
+ C --> D[Electron main]
+ D --> E[Local progress]
+```
+
+[Explore the curriculum](renderer/data.js) · [Inspect XP rules](renderer/gamification.js) · [Build a custom roadmap](https://github.com/Carmunra/roadmap-quest-template)
+
+**Uma contribuição útil** · Se um guia pressupõe algo que você ainda não aprendeu, indique o módulo, a etapa e o conceito que faltou. Evite compartilhar arquivos de progresso pessoal.
+
 ## ✨ O que o aplicativo oferece
 
 - **Visual Bioluminescent Dark Lab** (com alternância para **Modo Claro ☀️/🌙**)
